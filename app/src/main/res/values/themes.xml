@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SciFiCalc" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:statusBarColor">@color/display_bg</item>
+    </style>
+
+    <style name="Theme.SciFiCalc" parent="Base.Theme.SciFiCalc" />
+
+    <style name="CalcButton" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="shapeAppearanceOverlay">@style/RoundedButton</item>
+    </style>
+
+    <style name="CalcButton.Orange">
+        <item name="backgroundTint">@color/orange</item>
+    </style>
+
+    <style name="CalcButton.DarkGray">
+        <item name="backgroundTint">@color/dark_gray</item>
+    </style>
+
+    <style name="CalcButton.LightGray">
+        <item name="backgroundTint">@color/light_gray</item>
+    </style>
+
+    <style name="RoundedButton" parent="">
+        <item name="cornerSize">8dp</item>
+    </style>
+</resources>
